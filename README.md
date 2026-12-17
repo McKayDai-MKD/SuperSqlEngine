@@ -49,4 +49,4 @@ string result = generator.Generate(info);    // 重新生成 SQL
 - 仓库里有一个 `config-sample.txt`，内容是分表配置的样例，和这个解析器无关。
 
 > **状态**：个人早期项目，已停止维护，代码原样保留，仅供参考。
-> **许可证**：Apache-2.0，见 [LICENSE](LICENSE)。
+> **许可证**：这个仓库没有放 LICENSE 文件。它包含的 `YASqlEngine/` 目录与 [YASqlEngine](https://github.com/McKayDai-MKD/YASqlEngine) 仓库是同一份代码（那边是 Apache-2.0），但本仓库整体默认保留所有权利。
